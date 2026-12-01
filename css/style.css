@@ -264,3 +264,13 @@ footer .btn{margin-top:1.2rem;padding:12px 24px}
   .insta img{width:min(280px,100%);margin:auto}
   .insta .lead{margin:0 auto}
 }
+
+/* footer WhatsApp button in WhatsApp green; keep the floating button off the footer text */
+.btn-wa{background:#25d366;color:#fff}
+.btn-wa:hover{background:#1ebe5b}
+.foot-bottom .wrap{padding-right:80px}
+@media(max-width:560px){
+  footer .btn-wa{width:100%;justify-content:center}
+  .foot-bottom{padding-bottom:90px}
+  .foot-bottom .wrap{padding-right:0}
+}
