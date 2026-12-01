@@ -250,3 +250,17 @@ footer .btn{margin-top:1.2rem;padding:12px 24px}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .dot.on::after{transform:none}
 }
+
+/* ---------- Instagram ---------- */
+.ig-ic{width:15px;height:15px;fill:currentColor;vertical-align:-2px}
+.foot-contact a{overflow-wrap:anywhere}
+.insta{display:grid;grid-template-columns:auto 1fr;gap:4rem;align-items:center}
+.insta img{width:300px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 14px 40px rgba(15,42,29,.12)}
+.insta-handle{font-weight:600;color:var(--green);margin:1rem 0 1.4rem;overflow-wrap:anywhere}
+.btn-insta{background:linear-gradient(45deg,#f9a825,#e1306c 55%,#833ab4);color:#fff}
+.btn-insta:hover{filter:brightness(1.08)}
+@media(max-width:760px){
+  .insta{grid-template-columns:1fr;gap:2rem;text-align:center}
+  .insta img{width:min(280px,100%);margin:auto}
+  .insta .lead{margin:0 auto}
+}
