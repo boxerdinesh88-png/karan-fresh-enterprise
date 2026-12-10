@@ -75,10 +75,11 @@ section.slider{padding:0}
 .active .anim > :nth-child(3),.page-hero .anim > :nth-child(3){animation-delay:.3s}
 .active .anim > :nth-child(4){animation-delay:.45s}
 /* slider controls: the gold fill on the active dot is the autoplay timer */
-.arrow{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;
+.arrow{position:absolute;z-index:5;bottom:16px;width:52px;height:52px;border-radius:50%;
   border:1px solid rgba(201,162,75,.7);background:rgba(15,42,29,.45);color:#fff;font-size:1.7rem;line-height:1;cursor:pointer;transition:.25s}
 .arrow:hover{background:var(--gold);color:var(--green)}
-.prev{left:22px}.next{right:22px}
+/* beside the dots, so they never cover the slide text */
+.prev{left:calc(50% - 150px)}.next{right:calc(50% - 150px)}
 .slider-nav{position:absolute;z-index:5;left:0;right:0;bottom:30px;display:flex;justify-content:center;gap:8px}
 .dot{position:relative;width:48px;height:24px;border:0;background:none;cursor:pointer;padding:0}
 .dot::before,.dot::after{content:"";position:absolute;left:0;right:0;top:10px;height:4px;border-radius:2px;background:rgba(128,128,128,.45)}
